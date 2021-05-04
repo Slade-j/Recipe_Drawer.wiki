@@ -1,5 +1,5 @@
-Frontend Routes
-----------
+# Frontend Routes
+
 ## /
 - Main splash includes login form
 
@@ -9,8 +9,8 @@ Frontend Routes
 ## /books/:id
 - display books and contents
 
-Backend Routes
-----------
+# Backend Routes
+
 ## GET /api/recipes
 - get all user recipes
 
