@@ -11,16 +11,16 @@
 
 # Backend Routes
 
-## GET /api/recipes
+## `/api/recipes`
 - get all user recipes
 
-## GET /api/books
+## `GET /api/books`
 - get all user books
 
-## GET /api/books/:id
+## `GET /api/books/:id`
 - get all book sections and recipes
 
-## POST /api/recipes
+## `POST /api/recipes`
 - upload recipe from image
 - ocr api call
 - s3 bucket storage
@@ -28,37 +28,37 @@
 - (optional) place recipe in sections
 - (optional) create book and/or section
 
-## POST /api/recipes/:bookId
+## `POST /api/recipes/:bookId`
 - add existing recipe to a book default section
 - (optional) section placement/creation
 
-## POST /api/books/
+## `POST /api/books/`
 - create a new book
 
-## POST /api/books/:id
+## `POST /api/books/:id`
 - create a new section
 - (optional) add existing recipes
 
-## PUT /api/books/:id
+## `PUT /api/books/:id`
 - change book title
 
-## PUT /api/section/:id
+## `PUT /api/section/:id`
 - rename section
 
-## PUT /api/recipes/:id
+## `PUT /api/recipes/:id`
 - change recipe title
 
-## DELETE /api/recipes/:id
+## `DELETE /api/recipes/:id`
 - permanently remove recipe from user
 
-## DELETE /api/recipes/:bookId
+## `DELETE /api/recipes/:bookId`
 - remove recipe from specific book
 
-## DELETE /books/:id
+## `DELETE /books/:id`
 - remove specific book and all sections
 -(optional) permanently remove all recipes contained
 
-## DELETE /sections/:id
+## `DELETE /sections/:id`
 - remove section from book
 - (optional) permanently remove all recipes therein
 - (optional) keep recipes in another book section/create section
