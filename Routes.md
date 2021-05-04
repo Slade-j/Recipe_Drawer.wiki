@@ -1,12 +1,12 @@
 # Frontend Routes
 
-## /
+## `/`
 - Main splash includes login form
 
-## /sign-up
+## `/sign-up`
 - signup form
 
-## /books/:id
+## `/books/:id`
 - display books and contents
 
 # Backend Routes
