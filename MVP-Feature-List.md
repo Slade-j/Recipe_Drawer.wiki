@@ -29,10 +29,10 @@ Minimum Viable Product Feature List
 - Users can delete books and save recipes
 - Users can delete books and permanently delete recipes
 
-## 7. _Bonus - Search
+## 7. (Bonus) Search
 - Users can search books and recipes by title or category
 
-## 8. _Bonus - Shopping Lists
+## 8. (Bonus) Shopping Lists
 - Users can generate shopping list via recipes
 - Users can edit shopping lists by excluding items upon creation
 - Users can edit shopping lists by deleting items off a shopping lists
