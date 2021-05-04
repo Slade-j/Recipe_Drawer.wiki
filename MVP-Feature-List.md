@@ -40,4 +40,4 @@ Minimum Viable Product Feature List
 - Users can delete shopping lists
 - Users can save shopping lists
 - Users can search shopping lists
-- Users can merge shopping lists under new titlel
+- Users can merge shopping lists under new title
