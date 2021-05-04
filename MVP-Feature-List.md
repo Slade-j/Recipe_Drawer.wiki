@@ -14,36 +14,30 @@ Minimum Viable Product Feature List
 - Discussion of both challenges faced and the way the team solved them
 - Code snippets to highlight the best code
 
-## 3. Live chat
-- Users can post to a message board
-- User can edit owned message
-- User can delete owned message
-- User read live feed on message board
+## 3. Recipes
+- Users can upload a recipe from an image
+- Users can edit recipe title
+- Users can delete recipe from app
+- Users can view all recipes
 
-## 4. Channels
-- Users can create channels
-- Users can add other users to owned channels
-- Users can leave channels they have been added to
+## 4. Books
+- Users can create books
+- Users can add recipes to books
+- Users can delete recipes from books
 - Users share channel message board where they can live chat
-- Users can react to messages of other users
+- Users have default book
+- Users can delete books and save recipes
+- Users can delete books and permanently delete recipes
 
-## 5. Direct Message
-- Users can add other users to direct messages
-- Users in a direct message can share a live chat
+## 7. _Bonus - Search
+- Users can search books and recipes by title or category
 
-## 6. Teams or multi-person DM
-- Users can add multiple users to DM
-- All users in multi-DM share a live chat
-
-## 7. _Bonus - Enriched Text
-- Users are able to change font and layout of messages via a provided menu
-
-## 8. _Bonus - Notifications
-- Users are notified if a live chat they belong to is updated
-- Users can turn on or off notifications to a given channel or DM
-
-## 9. _Bonus - Emojis
-- Users are able to post emojis from a bank of existing emojis as reaction or as part of message content
-
-## 10. _Bonus - Search Messages_
-- Users are able to search messages within a given live chat
+## 8. _Bonus - Shopping Lists
+- Users can generate shopping list via recipes
+- Users can edit shopping lists by excluding items upon creation
+- Users can edit shopping lists by deleting items off a shopping lists
+- Users can rename shopping lists
+- Users can delete shopping lists
+- Users can save shopping lists
+- Users can search shopping lists
+- Users can merge shopping lists under new titlel
