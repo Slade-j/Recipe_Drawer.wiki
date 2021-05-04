@@ -1,1 +1,1 @@
- [Draw.SQL](https://drawsql.app/appacademy-5/diagrams/recipe-drawer#)
+ [DrawSQL Diagram](https://drawsql.app/appacademy-5/diagrams/recipe-drawer#)
